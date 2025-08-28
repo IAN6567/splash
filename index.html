@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+    <html lang="en">
+      <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>PulseSound Systems — Professional Sound & Event Services</title>
+        <meta name="description" content="PulseSound Systems: pro sound rental, installation, live events, DJ services, lighting, and AV. See past events, reviews, and contact us directly." />
+        <link rel="stylesheet" href="css/styles.css" />
+      </head>
+      <body>
+        <header class="site-header">
+          <div class="container header-inner">
+            <a class="brand" href="#hero">PulseSound</a>
+
+            <button id="navToggle" class="nav-toggle" aria-expanded="false" aria-controls="primaryNav">
+              <span class="sr-only">Toggle navigation</span>
+              ☰
+            </button>
+
+            <nav id="primaryNav" class="primary-nav" aria-label="Primary">
+              <ul>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#events">Events</a></li>
+                <li><a href="#reviews">Reviews</a></li>
+                <li><a href="#contact">Contact</a></li>
+              </ul>
+            </nav>
+          </div>
+        </header>
+
+        <main>
+          <section id="hero" class="hero">
+            <div class="container hero-grid">
+              <div class="hero-content">
+                <h1>Professional Sound Systems & Event Services</h1>
+                <p>High-fidelity audio, dynamic lighting, and event production for concerts, weddings, corporate events, and more. We bring the sound — you bring the moment.</p>
+                <div class="hero-cta">
+                  <a class="btn primary" href="#contact">Request a Quote</a>
+                  <a class="btn outline" href="#events">See Our Events</a>
+                </div>
+                <ul class="hero-features">
+                  <li>State-of-the-art PA systems</li>
+                  <li>Experienced live engineers</li>
+                  <li>Custom event production</li>
+                </ul>
+              </div>
+
+              <div class="hero-media" aria-hidden="true">
+                <svg viewBox="0 0 800 540" xmlns="http://www.w3.org/2000/svg" role="img">
+                  <defs>
+                    <linearGradient id="g" x1="0" x2="1">
+                      <stop offset="0" stop-color="#111827" />
+                      <stop offset="1" stop-color="#0ea5a9" />
+                    </linearGradient>
+                  </defs>
+                  <rect width="100%" height="100%" fill="url(#g)"></rect>
+                  <g fill="#fff" opacity="0.12">
+                    <rect x="40" y="80" width="720" height="40" rx="6"></rect>
+                    <rect x="40" y="140" width="500" height="40" rx="6"></rect>
+                    <rect x="40" y="200" width="600" height="160" rx="6"></rect>
+                  </g>
+                </svg>
+              </div>
+            </div>
+          </section>
+
+          <section id="services" class="section services">
+            <div class="container">
+              <h2 class="section-title">Our Services</h2>
+              <p class="section-sub">From sound system rentals to complete event production — tailor-made for each client.</p>
+
+              <div id="servicesGrid" class="grid services-grid" role="list"></div>
+            </div>
+          </section>
+
+          <section id="events" class="section events">
+            <div class="container">
+              <div class="section-head">
+                <h2 class="section-title">Events — Past & Upcoming</h2>
+                <div class="events-filters" role="tablist" aria-label="Events filter">
+                  <button class="chip active" data-filter="all" role="tab" aria-selected="true">All</button>
+                  <button class="chip" data-filter="upcoming" role="tab">Upcoming</button>
+                  <button class="chip" data-filter="past" role="tab">Past</button>
+                </div>
+              </div>
+
+              <div id="eventsGrid" class="grid events-grid" role="list"></div>
+            </div>
+          </section>
+
+          <section id="reviews" class="section reviews">
+            <div class="container">
+              <h2 class="section-title">What Clients Say</h2>
+              <p class="section-sub">Real feedback from events we've supported.</p>
+
+              <div class="reviews-wrap">
+                <button id="prevReview" class="nav-arrow" aria-label="Previous review">‹</button>
+                <div id="reviewCard" class="review-card" role="region" aria-live="polite"></div>
+                <button id="nextReview" class="nav-arrow" aria-label="Next review">›</button>
+              </div>
+            </div>
+          </section>
+
+          <section id="contact" class="section contact">
+            <div class="container contact-grid">
+              <div class="contact-info">
+                <h2>Contact & Bookings</h2>
+                <p>Ready to make your event unforgettable? Get a tailored quote or call us directly.</p>
+
+                <ul class="contact-list">
+                  <li><strong>Phone:</strong> <a href="tel:+1234567890" id="phoneLink">+1 (234) 567-890</a></li>
+                  <li><strong>Email:</strong> <a href="mailto:info@pulsesound.example">info@pulsesound.example</a></li>
+                  <li><strong>Hours:</strong> Mon — Sat, 9:00 — 19:00</li>
+                </ul>
+
+                <div class="quick-actions">
+                  <a class="btn primary" href="tel:+1234567890">Call Now</a>
+                  <a class="btn outline" href="mailto:info@pulsesound.example">Email Us</a>
+                </div>
+              </div>
+
+              <form id="contactForm" class="contact-form" novalidate>
+                <label>
+                  Your name
+                  <input type="text" name="name" id="name" required placeholder="Jane Doe" />
+                </label>
+
+                <label>
+                  Email
+                  <input type="email" name="email" id="email" required placeholder="jane@example.com" />
+                </label>
+
+                <label>
+                  Phone (optional)
+                  <input type="tel" name="phone" id="phone" placeholder="+1 234 567 890" />
+                </label>
+
+                <label>
+                  Service interested in
+                  <select name="service" id="service" required>
+                    <option value="">Select a service...</option>
+                  </select>
+                </label>
+
+                <label>
+                  Event date (optional)
+                  <input type="date" name="date" id="date" />
+                </label>
+
+                <label>
+                  Message
+                  <textarea name="message" id="message" rows="5" placeholder="Tell us about your event..."></textarea>
+                </label>
+
+                <div class="form-actions">
+                  <button type="submit" class="btn primary">Send Request</button>
+                  <button type="button" id="saveDraft" class="btn outline">Save as Draft</button>
+                </div>
+
+                <p class="form-note">Submissions open an email draft to our bookings address. Alternatively call us for urgent requests.</p>
+
+                <div id="formFeedback" class="form-feedback" role="status" aria-live="polite"></div>
+              </form>
+            </div>
+          </section>
+        </main>
+
+        <footer class="site-footer">
+          <div class="container footer-inner">
+            <p>© <span id="year"></span> PulseSound Systems. All rights reserved.</p>
+            <nav aria-label="Footer">
+              <ul>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#events">Events</a></li>
+                <li><a href="#contact">Contact</a></li>
+              </ul>
+            </nav>
+          </div>
+        </footer>
+
+        <script type="module" src="js/main.js"></script>
+        <script type="module" src="js/data.js"></script>
+      </body>
+    </html>
